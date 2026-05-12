@@ -17,13 +17,17 @@ An **ESP8266**-based indoor temperature monitoring device that uploads sensor da
 
 ## Real Prototype
 
-![RemoteTemperatureSensor](https://drive.google.com/thumbnail?id=1xp6HWbwBK_k4gec03PSqzWsCKMNPpp0b&amp;sz=s400)
+### Demo Picture
+
+<p align="center">
+  <img src="https://drive.google.com/thumbnail?id=1xp6HWbwBK_k4gec03PSqzWsCKMNPpp0b&amp;sz=400" width="400" alt="Demo Picture">
+</p>
 
 ### Demo Video
 
 <p align="center">
   <a href="https://youtu.be/02hAFJrhL_o">
-    <img src="https://img.youtube.com/vi/02hAFJrhL_o/maxresdefault.jpg" width="600" alt="Demo Video">
+    <img src="https://img.youtube.com/vi/02hAFJrhL_o/maxresdefault.jpg" width="400" alt="Demo Video">
   </a>
 </p>
 
