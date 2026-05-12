@@ -15,6 +15,12 @@ An **ESP8266**-based indoor temperature monitoring device that uploads sensor da
 
 ---
 
+## Real Prototype
+
+![RemoteTemperatureSensor](https://drive.google.com/thumbnail?id=1xp6HWbwBK_k4gec03PSqzWsCKMNPpp0b&amp;sz=s400)
+
+---
+
 ## Hardware Requirements
 
 | Component | Model / Spec |
