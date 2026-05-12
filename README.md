@@ -26,7 +26,7 @@ This project began with a simple concern: avoiding the risk of temperature loss 
 ### Demo Picture
 
 <p align="center">
-  <img src="https://drive.google.com/thumbnail?id=1xp6HWbwBK_k4gec03PSqzWsCKMNPpp0b&amp;sz=s400" width="400" alt="Demo Picture">
+  <img src="https://drive.google.com/thumbnail?id=1xp6HWbwBK_k4gec03PSqzWsCKMNPpp0b&amp;sz=s800" width="400" alt="Demo Picture">
 </p>
 
 ### Demo Video
@@ -42,7 +42,7 @@ This project began with a simple concern: avoiding the risk of temperature loss 
 ### ThingSpeak Record
 
 <p align="center">
-  <img src="https://drive.google.com/thumbnail?id=1nIGArRwQgxxN8554MCBVQeWMvMn5igW1&amp;sz=s400" width="400" alt="ThingSpeak Record">
+  <img src="https://drive.google.com/thumbnail?id=1nIGArRwQgxxN8554MCBVQeWMvMn5igW1&amp;sz=s800" width="400" alt="ThingSpeak Record">
 </p>
 
 > Note: The device was initially placed inside a refrigerator and later moved to a plant growth chamber — this is why the recorded temperature rises noticeably partway through the chart.
