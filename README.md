@@ -15,6 +15,12 @@ An **ESP8266**-based indoor temperature monitoring device that uploads sensor da
 
 ---
 
+## Motivation
+
+This project began with a simple concern: avoiding the risk of temperature loss for stored samples and plants. A failure of a freezer, incubator, or growth chamber — even briefly — can ruin weeks or months of work. The idea that such a small, inexpensive device could meaningfully reduce the chance of those losses felt worth the effort — and indeed, it has come through on a few occasions.
+
+---
+
 ## Real Prototype
 
 ### Demo Picture
@@ -32,6 +38,14 @@ An **ESP8266**-based indoor temperature monitoring device that uploads sensor da
 </p>
 
 > Click the thumbnail to watch the demo on YouTube.
+
+### ThingSpeak Record
+
+<p align="center">
+  <img src="https://drive.google.com/thumbnail?id=1nIGArRwQgxxN8554MCBVQeWMvMn5igW1&amp;sz=400" width="400" alt="ThingSpeak Record">
+</p>
+
+> Note: The device was initially placed inside a refrigerator and later moved to a plant growth chamber — this is why the recorded temperature rises noticeably partway through the chart.
 
 ---
 
